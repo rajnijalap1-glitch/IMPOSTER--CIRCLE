@@ -1,0 +1,6 @@
+{
+  "name": "Imposter Circle",
+  "description": "Online multiplayer social deduction word game for 3 to 6 friends with 3 clue rounds, live voting, and dramatic imposter self-reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
